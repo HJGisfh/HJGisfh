@@ -32,7 +32,7 @@ A voice-first AI companion that guides you through 8,000 years of Chinese jade c
 
 ### [AIGC Shop Reel](https://github.com/1fHu/aigc-shop-reel) — AI Video Factory for TikTok Shop
 
-Autonomous agent pipeline that turns product listings into ready-to-publish short videos. Script generation, asset orchestration, end-to-end automation.
+ByteDance competition project (team member). Autonomous agent pipeline that turns product listings into ready-to-publish short videos — script generation, asset orchestration, end-to-end automation.
 
 `TypeScript` `AI Agent` `AIGC` `TikTok Shop`
 
