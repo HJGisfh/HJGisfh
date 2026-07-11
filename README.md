@@ -1,46 +1,44 @@
 # Hi, I'm Qianxiao Huang 👋
 
-**Full Stack Developer**
-
-I build things that blend technology with creativity. Currently exploring the intersection of AI and cultural heritage.
+> CS @ Tongji University. Building AI things that work.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Stack
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=fff)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=fff)
-![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask&logoColor=fff)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=fff)
+```
+Python  ·  TypeScript  ·  Dart  ·  C++
+FastAPI  ·  Vue 3  ·  Flask  ·  Flutter
+DeepSeek  ·  Anthropic SDK  ·  WebSocket  ·  SQLite
+```
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Builds
 
-### [玉灵童子 (JadeMirror)](https://github.com/HJGisfh/jademirror) — AI Jade Culture Companion
+### [CodeMind](https://github.com/HJGisfh/codemind) — A Coding Agent, From Scratch
 
-A little spirit born from ancient jade, guiding you through the mysteries of jade culture with AI.
+Not a wrapper. Not a LangChain demo. An AI coding agent with its own IDE, built from the ground up.
 
-An AI-driven interactive platform where you explore jade culture through natural voice conversations — no commands to memorize.
+27 tools. 3-gate permission pipeline. 4-layer context compaction. LLM-driven memory. Multi-agent teams. Monaco-powered Web IDE. Every piece — agent loop, tool dispatch, hook registry, cron scheduler, git worktree isolation — built to understand how it actually works.
 
-- **Voice-first interaction** — just talk, the AI agent handles the rest
-- **Psychological tests & jade matching** — discover which ancient jade resonates with you
-- **AI-powered jade generation** — create your own unique jade imagery
-- **Personal gallery** — collect and curate your creations
-- **Long-term memory & emotional companionship** — the spirit remembers you
+`Python` `FastAPI` `DeepSeek` `Monaco` `WebSocket` `Agent Architecture`
 
-`Vue 3` `Flask` `DeepSeek API` `Web Speech API` `Pinia` `SQLite`
+### [JadeMirror](https://github.com/HJGisfh/jademirror) — When Ancient Jade Meets AI
+
+A voice-first AI companion that guides you through 8,000 years of Chinese jade culture. Psychological profiling meets jade matching. AI-generated jade imagery. Long-term memory so the spirit remembers who you are.
+
+`Vue 3` `Flask` `DeepSeek` `Web Speech API` `Pinia` `SQLite`
+
+### [AIGC Shop Reel](https://github.com/1fHu/aigc-shop-reel) — AI Video Factory for TikTok Shop
+
+Autonomous agent pipeline that turns product listings into ready-to-publish short videos. Script generation, asset orchestration, end-to-end automation.
+
+`TypeScript` `AI Agent` `AIGC` `TikTok Shop`
 
 ---
 
-## 📫 Contact
+## 📫
 
-- **Email**: [qxh576148@gmail.com](mailto:qxh576148@gmail.com)
-- **GitHub**: [@HJGisfh](https://github.com/HJGisfh)
-
----
-
-*Open to collaboration and interesting ideas.*
+- Email: [qxh576148@gmail.com](mailto:qxh576148@gmail.com)
+- GitHub: [@HJGisfh](https://github.com/HJGisfh)
