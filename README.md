@@ -36,6 +36,12 @@ ByteDance competition project (team member). Autonomous agent pipeline that turn
 
 `TypeScript` `AI Agent` `AIGC` `TikTok Shop`
 
+### [EduGuide](https://github.com/HJGisfh/eduguide) — AI-Powered Learning Assistant
+
+Dual-layer AI learning platform. Global Library auto-builds vector knowledge bases from uploaded materials (PDF/PPTX/DOCX/EPUB) and online books. Project Learning Space drives adaptive learning through multi-turn Q&A, auto-generated quizzes, and mistake tracking. Powered by DeepSeek (text) + Qwen-VL (vision).
+
+`Python` `FastAPI` `React 19` `TypeScript` `DeepSeek` `ChromaDB` `PostgreSQL` `Docker`
+
 ---
 
 ## 📫
