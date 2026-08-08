@@ -1,6 +1,10 @@
 # Hi, I'm Qianxiao Huang 👋
 
-> CS @ Tongji University. Building AI things that work.
+> CS @ Tongji University. I build AI agents, full-stack apps, and whatever else catches my curiosity.
+
+I'm fascinated by **AI agents** — not just using them, but understanding how they work under the hood. I love taking things apart and building them from scratch: agent loops, tool dispatch, memory systems, permission pipelines. If it involves LLMs making decisions autonomously, I'm into it.
+
+Beyond agents, I do full-stack development (FastAPI / Vue / React) and occasionally dabble in mobile (Flutter). Always learning, always building.
 
 ---
 
